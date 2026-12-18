@@ -14,7 +14,7 @@ Completed so far:
 
 ## Model evaluation
 
-The broad-feature linear regression model achieved a validation RMSE of **0.12379** on log-transformed sale prices. The evaluation used one fixed 80/20 split with `random_state=42`. This score is useful for learning and model development, but it is not a robust final estimate because multiple feature sets were compared on the same validation split. Cross-validation is a planned next step.
+Five-fold cross-validation compared linear regression, Ridge regression, Random Forest, and HistGradientBoosting using RMSE on log-transformed sale prices. HistGradientBoosting achieved the lowest mean CV RMSE (**0.1347**, standard deviation **0.0180**). Its Kaggle submission scored **0.12952** on the competition test set. The CV and Kaggle scores come from different data splits, so they should be interpreted separately. These results are development estimates after comparing several models.
 
 ## Notebooks
 
